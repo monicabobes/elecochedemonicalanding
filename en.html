@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+      @theme {
+        --font-display: "Montserrat", sans-serif; 
+        --font-quote: "Dancing Script", serif; 
+        --color-monica-pink-300: oklch(0.73 0.21 346);
+        --color-monica-cyan-300: oklch(0.90 0.11 197);
+      }
+    </style>
+  </head>
+  <body class="bg-monica-cyan-300">
+    <div class="hero flex flex-col h-screen">
+      <div class="text-right pt-5 pr-10 underline font-bold text-2xl"><a href="index.html">Español</a></div>
+      <div class="m-auto text-center flex flex-col md:flex-row">
+        <div class="m-auto">
+          <img src="monica.png" />
+        </div>
+        <div>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold mb-6 md:mb-8 lg:mb-10">
+            El coche de Mónica
+          </h1>
+
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-display mb-6 md:mb-8 lg:mb-10">
+            Private transportation service
+          </h2>
+
+          <p class="text-5xl md:text-6xl lg:text-7xl font-bold font-quote text-monica-pink-300 mb-6 md:mb-8 lg:mb-10">“Your ride starts with a smile”</p>
+          <p class="text-1xl md:text-2xl lg:text-3xl font-display"><a href="mailto:elcochedemonica@gmail.com">elcochedemonica@gmail.com</a></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
